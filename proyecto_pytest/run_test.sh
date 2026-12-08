@@ -2,7 +2,7 @@
 set -e   # si un comando falla, el script se detiene y Jenkins marca el build como fallido
 
 echo "Ingresando al directorio del proyecto"
-cd proyecto_pytest
+cd "$(dirname "$0")"
 
 echo "Creando entorno virtual"
 python3 -m venv venv
