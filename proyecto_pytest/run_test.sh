@@ -5,8 +5,10 @@ echo "Ingresando al directorio del proyecto"
 cd "$(dirname "$0")"
 
 echo "Creando entorno virtual"
-python3 -m venv venv
 
+if [ ! -d "venv" ]; then
+    python3 -m venv venv
+fi
 echo "Activando entorno virtual"
 source venv/bin/activate
 
